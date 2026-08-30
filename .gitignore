@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Python virtual environment
+venv/
+backend/venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQLite temporary files
+*.db-journal
